@@ -1,0 +1,136 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "DM Sans",
+      "role": "body"
+    },
+    {
+      "family": "Inter",
+      "role": "heading"
+    }
+  ],
+  "colors": {
+    "primary": "#2C333C",
+    "secondary": "#0F172A",
+    "accent": "#4E7CFF",
+    "background": "#FFFFFF",
+    "textPrimary": "#000000",
+    "link": "#4E7CFF"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "DM Sans",
+      "heading": "Inter"
+    },
+    "fontStacks": {
+      "heading": [
+        "PT Serif",
+        "Georgia",
+        "serif"
+      ],
+      "body": [
+        "DM Sans",
+        "system-ui",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "DM Sans",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "72px",
+      "h2": "44px",
+      "body": "20px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "10px"
+  },
+  "components": {
+    "buttonPrimary": {
+      "background": "#4E7CFF",
+      "textColor": "#FFFFFF",
+      "borderColor": "#28CDCF",
+      "borderRadius": "10px",
+      "borderRadiusCorners": {
+        "topLeft": "10px",
+        "topRight": "10px",
+        "bottomRight": "10px",
+        "bottomLeft": "10px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#1E293B",
+      "textColor": "#FFFFFF",
+      "borderRadius": "8px",
+      "borderRadiusCorners": {
+        "topLeft": "8px",
+        "topRight": "8px",
+        "bottomRight": "8px",
+        "bottomLeft": "8px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.png",
+    "favicon": "File saved at: attached_assets/favicon.png",
+    "ogImage": "File saved at: attached_assets/ogImage.png",
+    "logoHref": "File saved at: attached_assets/logoHref.html",
+    "logoAlt": "Navbar logo link"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 14,
+    "reasoning": "Selected #14 because it is visible, located in the header, links to the homepage, and matches the brand inferred from the URL and page title.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 7,
+      "text": "Start For Free",
+      "reasoning": "Button #5 has a vibrant blue background (#4E7CFF) and action-oriented text 'Start For Free', making it a strong candidate for the primary CTA."
+    },
+    "secondary": {
+      "index": 5,
+      "text": "Get Started",
+      "reasoning": "Button #0 has a different color group (#1E293B) and also features action-oriented text 'Get Started', suitable for a secondary CTA."
+    },
+    "confidence": 0.95
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "medium",
+    "targetAudience": "businesses looking for AI receptionist solutions"
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.95,
+    "colors": 0.9,
+    "overall": 0.925
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 14,
+        "selectedLogoReasoning": "Selected #14 because it is visible, located in the header, links to the homepage, and matches the brand inferred from the URL and page title.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}

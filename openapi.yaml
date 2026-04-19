@@ -1,0 +1,114 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: demo
+    description: Demo request operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  /demo-request:
+    post:
+      operationId: submitDemoRequest
+      tags: [demo]
+      summary: Submit a demo request
+      description: Captures a demo booking lead and sends an email notification
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DemoRequestBody"
+      responses:
+        "201":
+          description: Demo request submitted successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DemoRequestResponse"
+        "400":
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    DemoRequestBody:
+      type: object
+      properties:
+        name:
+          type: string
+          description: Full name of the business owner
+        businessName:
+          type: string
+          description: Name of the business
+        businessType:
+          type: string
+          description: Type of business (e.g. HVAC, Salon, etc.)
+        phone:
+          type: string
+          description: Phone number
+        email:
+          type: string
+          description: Email address (optional)
+        website:
+          type: string
+          description: Business website URL (optional)
+      required:
+        - name
+        - businessName
+        - businessType
+        - phone
+    DemoRequestResponse:
+      type: object
+      properties:
+        success:
+          type: boolean
+        message:
+          type: string
+        id:
+          type: integer
+      required:
+        - success
+        - message
+        - id
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
